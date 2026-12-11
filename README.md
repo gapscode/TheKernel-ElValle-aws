@@ -4,7 +4,7 @@ Punto de venta para Silpanchería El Valle, desplegado con **Amazon S3 y CloudFr
 
 **Demo en AWS:** [enlace de CloudFront]
 
-> El Valle POS es un **proyecto grupal** ([repositorio original](https://github.com/almandro/TheKernel-ElValle)), ya desplegado en Vercel. Este fork documenta un despliegue alternativo de su frontend en AWS.
+> El Valle POS es un **proyecto grupal** ([repositorio original](https://github.com/almandro/TheKernel-ElValle))Este fork documenta un despliegue de su frontend en AWS.
 > **Despliegue en AWS:** Gabriel Jhoan Cespedes Garcia.
 
 ## Funciones
@@ -64,9 +64,4 @@ cp .env.example .env
 npm run dev
 ```
 
-La aplicación queda en `http://localhost:3000`.
-
-## Limpieza de recursos en AWS
-
-1. Deshabilitar la distribución de CloudFront, esperar y eliminarla.
-2. Vaciar y eliminar el bucket de S3.
+La aplicación queda en ![App desplegada](d1i6ljq51l4xxs.cloudfront.net).
