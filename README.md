@@ -53,9 +53,8 @@ No incluye backend, por lo que la sincronización entre dispositivos y el Copilo
 |---|---|
 | Web funcionando | ![Web](docs/aws/capturas/01-web.png) |
 | Archivos en S3 | ![Bucket](docs/aws/capturas/02-bucket.png) |
-| Acceso público bloqueado | ![Bloqueo](docs/aws/capturas/03-bloqueo.png) |
+
 | Distribución de CloudFront | ![CloudFront](docs/aws/capturas/04-cloudfront.png) |
-| Acceso directo a S3 denegado | ![Denegado](docs/aws/capturas/05-denegado.png) |
 
 ## Desarrollo local
 
